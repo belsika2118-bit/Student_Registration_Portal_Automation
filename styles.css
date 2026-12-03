@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #667eea, #764ba2);
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.container {
+background: white;
+width: 400px;
+padding: 30px;
+border-radius: 15px;
+box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+text-align: center;
+color: #333;
+margin-bottom: 25px;
+font-size: 24px;
+}
+
+label {
+display: block;
+margin-bottom: 7px;
+color: #333;
+font-weight: bold;
+}
+
+input, select {
+width: 100%;
+padding: 12px;
+margin-bottom: 18px;
+border: 1px solid #ccc;
+border-radius: 7px;
+font-size: 14px;
+}
+
+input:focus, select:focus {
+outline: none;
+border-color: #667eea;
+}
+
+button {
+width: 100%;
+padding: 13px;
+background: #667eea;
+color: white;
+border: none;
+border-radius: 7px;
+font-size: 16px;
+cursor: pointer;
+}
+
+button:hover {
+background: #764ba2;
+}
+
+#success-message {
+margin-top: 15px;
+text-align: center;
+color: green;
+font-weight: bold;
+}

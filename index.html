@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Student Registration Form</h2>
+
+    <label>Name:</label>
+    <input type="text" id="name">
+
+    <label>Email:</label>
+    <input type="email" id="email">
+
+    <label>Phone:</label>
+    <input type="text" id="phone">
+
+    <label>Course:</label>
+    <select id="course" required>
+        <option value="">Select Course</option>
+        <option value="python">Python</option>
+        <option value="java">Java</option>
+        <option value="django">Django</option>
+        <option value="sql">SQL</option>
+    </select>
+
+    <button type="submit" id="submit-button">
+        Register
+    </button>
+
+    <p id="success-message"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
